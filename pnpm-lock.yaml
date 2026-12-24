@@ -11,7 +11,6 @@ overrides:
   postcss-selector-parser: 7.1.8
   ws: 8.23.0
   vitepress>vite: 6.4.6
-  vite@8: 8.3.7
   esbuild@<0.25.0: 0.25.0
 
 importers:
@@ -108,7 +107,7 @@ importers:
         specifier: ~6.0.2
         version: 6.0.3
       vite:
-        specifier: 8.3.7
+        specifier: ^8.3.7
         version: 8.3.7(@types/node@24.19.2)(yaml@2.9.1)
       vue-tsc:
         specifier: ^3.2.8
@@ -142,7 +141,7 @@ importers:
         specifier: ~6.0.2
         version: 6.0.3
       vite:
-        specifier: 8.3.7
+        specifier: ^8.3.7
         version: 8.3.7(@types/node@24.19.2)(yaml@2.9.1)
       vitest:
         specifier: ^4.0.0
@@ -164,7 +163,7 @@ importers:
         specifier: ~6.0.2
         version: 6.0.3
       vite:
-        specifier: 8.3.7
+        specifier: ^8.3.7
         version: 8.3.7(@types/node@24.19.2)(yaml@2.9.1)
       vitest:
         specifier: ^4.0.0
@@ -176,7 +175,7 @@ importers:
         specifier: ~6.0.2
         version: 6.0.3
       vite:
-        specifier: 8.3.7
+        specifier: ^8.3.7
         version: 8.3.7(@types/node@24.19.2)(yaml@2.9.1)
       vitest:
         specifier: ^4.0.0
@@ -204,7 +203,7 @@ importers:
         specifier: ~6.0.2
         version: 6.0.3
       vite:
-        specifier: 8.3.7
+        specifier: ^8.3.7
         version: 8.3.7(@types/node@24.19.2)(yaml@2.9.1)
       vitest:
         specifier: ^4.0.0
@@ -1052,7 +1051,7 @@ packages:
     resolution: {integrity: sha512-b80aUQh3n+qEzzZm5oQp3rT2QImeCx58K6eFl/RkJ3d65KW0kTuv5lNsLRVAjbW9YRUpo/wzmvzMgV34bTAItA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
-      vite: 8.3.7
+      vite: ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
       vue: ^3.2.25 || ^3.6.0-rc.10
 
   '@vitest/coverage-v8@4.1.12':
@@ -1071,7 +1070,7 @@ packages:
     resolution: {integrity: sha512-fKShNpKZzupWZuY0z7egydvL0sqW4INEZBEExMBMAa6izlENEVHwoXgdaTCaBZ5fwlr4xf2o1wXC83n9RpO+NA==}
     peerDependencies:
       msw: ^2.4.9
-      vite: 8.3.7
+      vite: ^6.0.0 || ^7.0.0 || ^8.0.0
     peerDependenciesMeta:
       msw:
         optional: true
@@ -2457,7 +2456,7 @@ packages:
       '@vitest/ui': 4.1.12
       happy-dom: '*'
       jsdom: '*'
-      vite: 8.3.7
+      vite: ^6.0.0 || ^7.0.0 || ^8.0.0
     peerDependenciesMeta:
       '@edge-runtime/vm':
         optional: true
