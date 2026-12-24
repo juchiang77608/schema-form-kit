@@ -38,6 +38,18 @@
     "vitest": "^4.0.0",
     "vue-eslint-parser": "^10.2.0"
   },
+  "pnpm": {
+    "overrides": {
+      "cross-spawn": "7.1.2",
+      "minimatch@10": "11.0.10",
+      "glob@13": "14.0.6",
+      "postcss-selector-parser": "7.1.8",
+      "ws": "8.23.0",
+      "vitepress>vite": "6.4.6",
+      "vite@8": "8.3.7",
+      "esbuild@<0.25.0": "0.25.0"
+    }
+  },
   "lint-staged": {
     "*.{ts,tsx,vue,js}": [
       "eslint --fix",
